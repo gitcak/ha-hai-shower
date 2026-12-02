@@ -32,23 +32,32 @@ I created this integration by reverse engineering the haiapp APK and retriveing 
 
 ---
 
+<!-- ha-marketplace:exclude-start -->
 ## Installation
 
-### HACS (recommended)
+### Home Assistant 2026.11 and later: Marketplace
 
-1. Add this repository as a custom repository in HACS
-2. Search for "Hai Shower" and install
-3. Restart Home Assistant
+[![Open Hai Shower in Home Assistant Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=gitcak&repository=ha-hai-shower&category=integration)
 
-### Manual
+1. Open **Settings > Marketplace** and search for **Hai Shower**. If it isn't listed, choose **Add from link** and enter `https://github.com/gitcak/ha-hai-shower` (or use the badge above). Home Assistant may ask you to connect GitHub when adding a custom repository.
+2. Select **Install**. The Marketplace opens the setup flow.
+
+### Home Assistant 2026.6–2026.10: HACS
+
+1. In **HACS**, open **Custom repositories** and add `https://github.com/gitcak/ha-hai-shower` as an **Integration**.
+2. Search for **Hai Shower** and install it.
+3. Restart Home Assistant, then follow **Setup** below.
+
+### Manual installation
 
 1. Copy `custom_components/hai_shower` into your Home Assistant
-  `custom_components/` directory
-2. Restart Home Assistant
+   `custom_components/` directory.
+2. Restart Home Assistant, then follow **Setup** below.
+<!-- ha-marketplace:exclude-end -->
 
-### Setup
+## Setup
 
-1. Go to **Settings > Devices & Services > Add Integration**
+1. If the installer did not open setup, go to **Settings > Devices & Services > Add Integration**
 2. Search for **Hai Shower**
 3. Pick the discovered shower from the list, or enter its Bluetooth address
   manually
